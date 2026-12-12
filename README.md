@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Domukas. Full-stack developer. Self-taught programmer and designer from Lithuania." />
+<img src="assets/hero.svg" width="100%" alt="Domukas. Full-stack developer." />
 
 <br />
 
