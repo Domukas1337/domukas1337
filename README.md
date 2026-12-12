@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Domukas. Full-stack developer." />
+<img src="assets/hero.svg?v=2" width="100%" alt="Domukas. Full-stack developer." />
 
 <br />
 
